@@ -1,0 +1,125 @@
+/* Configurações Gerais */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4; /* Fundo levemente cinza como na imagem */
+    color: #333;
+}
+
+/* Cabeçalho Escuro */
+header {
+    background-color: #333;
+    padding: 20px 0;
+    text-align: center;
+}
+
+header nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+header nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+header nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* Container do Formulário */
+.container {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+h1 {
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+/* Estilização dos Campos */
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px; /* Bordas levemente arredondadas */
+    box-sizing: border-box; /* Garante que o padding não aumente o tamanho final */
+    font-size: 14px;
+    color: #555;
+}
+
+textarea {
+    height: 150px;
+    resize: vertical; /* Permite aumentar a altura, mas não a largura */
+}
+
+/* Botão Enviar */
+button {
+    background-color: #333;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #555;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 40px 0;
+    font-size: 12px;
+    color: #666;
+}
+/* Espaçamento para o conteúdo geral */
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+    line-height: 1.6; /* Melhora o espaço entre as linhas de texto */
+}
+
+/* Estilizando os títulos das seções */
+h2 {
+    border-bottom: 2px solid #333;
+    display: inline-block;
+    padding-bottom: 5px;
+    margin-top: 30px;
+    font-size: 20px;
+}
+
+/* Espaçamento nos itens da lista */
+ul li {
+    margin-bottom: 10px;
+    list-style-type: square; /* Muda a bolinha para um quadradinho, fica elegante */
+}
+.formacao-item h3 {
+    color: #333;
+    border-left: 4px solid #333;
+    padding-left: 10px;
+    margin-top: 25px;
+}
